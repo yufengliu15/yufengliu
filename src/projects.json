@@ -1,9 +1,16 @@
 [
   {
+    "id": "project11",
+    "title": "SPUT",
+    "description": "A quadruped robot I'm building from scratch, from wiring to kinematics to proper gaits.",
+    "image": "sput.gif",
+    "link": "https://github.com/yufengliu15/SPUTv2",
+    "date": "2026"
+  },
+  {
     "id": "project10",
     "title": "Copper Dome",
     "description": "Arm mounted rocket launcher made out of cardboard. Utilizes 2 servos and a joystick for precise aiming, allowing for counter measures of possible missile strikes towards the user.",
-    "technologies": ["Electrical", "Hopes and Dreams"],
     "image": "copper_dome.jpeg",
     "link": "https://www.youtube.com/shorts/t1lcQIdJ1OM",
     "date": "2025"
@@ -12,7 +19,6 @@
     "id": "project9",
     "title": "LCD IP Address Displayer",
     "description": "LCD circuit that displays the IP Address of a host system, allowing for an easy ssh into a headless device.",
-    "technologies": ["Bash", "Python", "Soldering", "Fusion 360"],
     "image": "lcdipaddress.jpeg",
     "link": "https://github.com/yufengliu15/lcdipaddress",
     "date": "2025"
@@ -21,7 +27,6 @@
     "id": "project8",
     "title": "DIY Filament Dry Box",
     "description": "3D modelled a filament dry box that works with Bambu Lab AMS Lite, holding up to 4 spools.",
-    "technologies": ["Fusion 360", "3D Modeling"],
     "image": "filamentdrybox.jpeg",
     "link": "https://github.com/yufengliu15/Filament-Dry-Box",
     "date": "2025"
@@ -30,25 +35,14 @@
     "id": "project1",
     "title": "cuwebring.org",
     "description": "A place for Carleton University students to share their websites. Currently has 10+ students using it.",
-    "technologies": ["Javascript", "CSS", "CI/CD"],
     "image": "cuwebring.jpg",
     "link": "https://github.com/yufengliu15/cu-webring",
-    "date": "2025"
-  },
-  {
-    "id": "project3",
-    "title": "ML Paper Implementations",
-    "description": "Implementing fundamental machine learning algorithms from scratch. (Still in progress)",
-    "technologies": ["Python", "TensorFlow", "PyTorch", "numPy"],
-    "image": "ml-papers.webp",
-    "link": "https://github.com/yufengliu15/ml-paper-implementations",
     "date": "2025"
   },
   {
     "id": "project4",
     "title": "Rambo the QNX Roomba",
     "description": "A Raspberry Pi 4B running QNX controls a Roomba vacuum cleaner equipped with an Arduino and four photoresistors for light-based navigation.",
-    "technologies": ["C", "QNX", "Arduino", "Embedded"],
     "image": "roomba.webp",
     "link": "https://github.com/bskdany/uOttaHack7",
     "date": "2025"
@@ -57,7 +51,6 @@
   "id": "project6",
   "title": "FoodBank AI",
   "description": "A webapp that utilizes computer vision (ResNet) that was finetuned to detect food items from the webcam.",
-  "technologies": ["Python", "Flask", "Computer Vision"],
   "image": "foodbankai.jpg",
   "link": "https://github.com/isharghura/FoodBank-AI",
   "date": "2024"
@@ -66,8 +59,8 @@
   "id": "project7",
   "title": "Anki Guitar Fretboard",
   "description": "Created a custom Anki deck for learning guitar fretboard. Has 1200+ downloads with positive reviews.",
-  "technologies": ["Python", "Anki"],
   "image": "Anki-icon.png",
+  "fit": true,
   "link": "https://github.com/yufengliu15/anki-guitar-fretboard",
   "date": "2024"
 }

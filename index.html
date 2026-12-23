@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000000">
+<meta name="description" content="Yufeng Liu, a computer science student at Carleton University who likes building physical things.">
+<title>Yufeng Liu</title>
+<link rel="icon" href="/images/favicon.ico">
+<link rel="manifest" href="/manifest.json">
+<script type="module" src="/src/main.js"></script>
+</head>
+<body>
+<canvas id="splat" hidden aria-label="SPUT, a four-legged robot drawn in white dots, walking over broken rock" role="img"></canvas>
+
+<nav>
+  <a href="/"><img src="/images/eye.svg" alt="">yufengliu.tech</a>
+  <div>
+    <a href="/projects">projects</a>
+    <a href="/gallery">gallery</a>
+    <a href="/blog">blog</a>
+  </div>
+</nav>
+
+<div id="intro" data-view="intro" hidden>
+  <h1>I'm Yufeng Liu.</h1>
+  <p>I'm in my final year of computer science at Carleton University 🇨🇦 and I like building physical things (see <a href="/projects">projects</a>).</p>
+  <div class="contact">
+    <button data-gate>Say hi</button>
+    <small>coffee chat, email, socials</small>
+  </div>
+</div>
+
+<main hidden>
+  <section data-view="projects" aria-label="Projects">
+    <a class="lead" id="lead" target="_blank" rel="noreferrer"></a>
+    <div class="cards" id="cards"></div>
+  </section>
+
+  <section data-view="gallery" aria-label="Gallery">
+    <p>I've recently come to appreciate documenting life and my various journeys around the world, so here are some of my favourite photos from those travels.<br>Camera body: Sony A6700<br>Lens: Sigma 17-40mm f/1.8</p>
+    <div id="rows"></div>
+  </section>
+
+  <section data-view="blog" aria-label="Blog">
+    <ul class="posts" id="posts"></ul>
+  </section>
+
+  <section data-view="post"><article id="post"></article></section>
+</main>
+
+<footer hidden>
+  <div class="contact">
+    <button data-gate>Say hi</button>
+    <small>coffee chat, email, socials</small>
+  </div>
+  <a href="https://cu-webring.org/">cuwebring</a>
+</footer>
+
+<dialog id="gate" aria-labelledby="gate-title">
+  <header>
+    <h2 id="gate-title">Are you human?</h2>
+    <button id="gate-close">Close</button>
+  </header>
+  <div id="test">
+    <div id="turnstile"></div>
+    <button id="pad"><span id="pad-text" aria-live="assertive"></span></button>
+  </div>
+  <div id="open" hidden>
+    <div class="slot"><span>Coffee Chat</span><span id="to-calendly"></span></div>
+    <div class="slot"><span>Email</span><span id="to-email"></span></div>
+    <div class="slot"><span>Socials</span><span id="to-socials"></span></div>
+  </div>
+</dialog>
+
+<dialog id="light" aria-label="Photo"><img alt=""></dialog>
+</body>
+</html>
